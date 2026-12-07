@@ -4,11 +4,11 @@
   </a>
 </p>
 
-### Umbwela is a place to build ideas as a team.
+### Umbwela is a pre-incorporation framework which allows teams who lack money to build ideas.
 
 **Your work is literally your ownership.**
 
-Umbwela is a pre-incorporation framework. Everything people contribute to a project, whether time or equipment, is recorded on a ledger as they go. If a project decides to incorporate, that ledger becomes the cap table: each person's ownership percentage, traced back to the work that earned it.
+Everything people contribute to a project, whether time or equipment, is recorded on a ledger as they go. If a project decides to incorporate, that ledger becomes the cap table: each person's ownership percentage, traced back to the work that earned it.
 
 - **Free forever.** Invited people join directly. Anyone else can earn a free account.
 - **Community Hubs.** Local groups that run projects together, starting in Brisbane.

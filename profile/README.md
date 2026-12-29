@@ -6,15 +6,15 @@
 
 **Build together. Own what you build.**
 
-Umbwela is a free, shared record of who built what, for teams building an idea before they have money or a company.
+Umbwela is the full legal framework for building something together with no money. Everyone signs the same agreements, a teammate approves each piece of work, and approved work earns you ownership of what you build. What the team makes is held for everyone, so nobody can walk off with it.
 
-Each person logs the work they put in, and a teammate approves it. Nobody approves their own work. Approved work becomes that person's share, so who owns what is settled by the work itself, not by a promise.
+You own what you've done, not what you said you'd do. Nobody approves their own work, the leader included.
 
-**Bring work you've already done.** Start a new project, or put one you've already started on the record.
+**Already started?** Bring your team, and the work you've done so far counts too.
 
 **Ownership stays.** If a project doesn't go further, everyone keeps their record and their share.
 
-**If it becomes a company,** the record becomes the cap table, every percentage traced to the work that earned it.
+**If it becomes a company,** your cap table is already written, and every percentage traces back to the work that earned it.
 
 Accounts are free.
 
